@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bkaptfv4xtot3"
-path="res://.godot/imported/najwa-portfolio.png-e8ab18c4e0313a6cba5dd11e707f1013.ctex"
+uid="uid://ct6nxkx7bq227"
+path="res://.godot/imported/najwa-portfolio.apple-touch-icon.png-e1adb4abdffd4d094833849f335ed6e6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://export/najwa-portfolio.png"
-dest_files=["res://.godot/imported/najwa-portfolio.png-e8ab18c4e0313a6cba5dd11e707f1013.ctex"]
+source_file="res://PORTFOLIO2026/godot/najwa-portfolio.apple-touch-icon.png"
+dest_files=["res://.godot/imported/najwa-portfolio.apple-touch-icon.png-e1adb4abdffd4d094833849f335ed6e6.ctex"]
 
 [params]
 
